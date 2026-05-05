@@ -1,8 +1,4 @@
-/* =========================================
-   HBO Max Argentina Clone — style.css
-   ========================================= */
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
   --black:       #000000;
@@ -24,8 +20,6 @@
   --banner-h:    72px;
 }
 
-html { scroll-behavior: smooth; }
-
 body {
   background: var(--black);
   color: var(--white);
@@ -39,7 +33,7 @@ body {
 a { text-decoration: none; color: inherit; }
 .hidden { display: none !important; }
 
-/* ─── STICKY BOTTOM BANNER ─── */
+/* footer */
 .sticky-banner {
   position: fixed;
   bottom: 0; left: 0; right: 0;
@@ -126,7 +120,7 @@ a { text-decoration: none; color: inherit; }
 }
 .sticky-btn:hover { background: var(--white); color: var(--black); }
 
-/* ─── NAVBAR ─── */
+/* navbar */
 .navbar {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -174,7 +168,6 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
   transition: background 0.2s;
 }
-.nav-links a:hover { background: rgba(255,255,255,0.07); }
 
 .nav-cta {
   display: flex;
@@ -206,7 +199,7 @@ a { text-decoration: none; color: inherit; }
 }
 .btn-suscribe:hover { background: #e0e0e0; }
 
-/* ─── HERO ─── */
+/* fondo principal*/
 .hero {
   position: relative;
   height: 100vh;
@@ -315,7 +308,7 @@ a { text-decoration: none; color: inherit; }
 }
 .hero-disclaimer a { color: #88aaee; text-decoration: underline; }
 
-/* ─── PLANS ─── */
+/* planes*/
 .plans-section {
   background: var(--black);
   padding: 80px 40px 60px;
@@ -476,7 +469,6 @@ a { text-decoration: none; color: inherit; }
 }
 .plans-legal a { color: #88aaee; text-decoration: underline; }
 
-/* ─── TAGLINE + CHARS ─── */
 .tagline-section {
   background: var(--black);
   padding: 80px 0 0;
@@ -508,7 +500,7 @@ a { text-decoration: none; color: inherit; }
   min-width: 0;
 }
 
-/* ─── CATEGORIES ─── */
+/* categorias */
 .categories-section {
   background: var(--black);
   border-top: 1px solid #111;
@@ -534,7 +526,7 @@ a { text-decoration: none; color: inherit; }
   background-color: #1a1a1a;
 }
 .cat-item:hover { background-color: rgba(255,255,255,0.04); }
-.cat-item:last-child { border-right: none; }
+
 
 .cat-name {
   font-size: 13px;
@@ -558,7 +550,7 @@ a { text-decoration: none; color: inherit; }
   color: var(--gray);
 }
 
-/* ─── ESTRENOS ─── */
+/* estrenos*/
 .estrenos-section {
   background: var(--black);
   padding: 70px 40px;
@@ -592,7 +584,6 @@ a { text-decoration: none; color: inherit; }
   cursor: pointer;
   transition: transform 0.2s;
 }
-.estreno-card:hover { transform: scale(1.02); z-index: 2; }
 
 .estreno-overlay {
   position: absolute;
@@ -626,10 +617,7 @@ a { text-decoration: none; color: inherit; }
   text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
 }
 
-.estreno-logo-txt span { display: block; font-size: 18px; }
-.estreno-logo-txt.red-txt { color: #ff4444; }
-.estreno-logo-txt.big-txt { font-size: 32px; }
-.yellow-txt { color: var(--yellow); }
+
 
 .estreno-cast {
   font-size: 11px;
@@ -646,7 +634,7 @@ a { text-decoration: none; color: inherit; }
   display: block;
 }
 
-/* ─── DESCUBRE ─── */
+/* descubre */
 .descubre-section {
   background: var(--black);
   padding: 70px 40px;
@@ -728,7 +716,7 @@ a { text-decoration: none; color: inherit; }
 
 .descubre-cta { margin-top: 16px; }
 
-/* ─── FAQ ─── */
+/* faq */
 .faq-section {
   background: var(--black);
   padding: 60px 0 0;
@@ -787,7 +775,7 @@ a { text-decoration: none; color: inherit; }
 
 .faq-a p + p { margin-top: 12px; }
 
-/* ─── FOOTER ─── */
+/* desripcion */
 .footer {
   background: var(--black);
   padding: 48px 40px 40px;
@@ -837,7 +825,7 @@ a { text-decoration: none; color: inherit; }
   line-height: 1.6;
 }
 
-/* ─── RESPONSIVE ─── */
+/* responsive */
 @media (max-width: 900px) {
   .plans-grid { grid-template-columns: 1fr; max-width: 420px; }
   .estrenos-grid, .descubre-grid { grid-template-columns: repeat(2, 1fr); }
