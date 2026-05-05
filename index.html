@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HBO Max – Mirá series, películas y más</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== STICKY BOTTOM BANNER ===== -->
+  <div class="sticky-banner">
+    <div class="sticky-left">
+      <span class="sticky-offer">OFERTA POR</span>
+      <span class="sticky-limited">TIEMPO LIMITADO</span>
+    </div>
+    <div class="sticky-center">
+      <span class="sticky-save">AHORRA </span>
+      <span class="sticky-pct">50%</span>
+      <span class="sticky-ast">*</span>
+      <div class="sticky-sub">SOLO EN LOS PLANES ANUALES</div>
+    </div>
+    <a href="#planes" class="sticky-btn">SUSCRÍBETE AHORA</a>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg viewBox="0 0 90 40" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+          <text x="0" y="22" font-family="Arial Black, sans-serif" font-size="18" font-weight="900" fill="white">HBO</text>
+          <text x="0" y="38" font-family="Arial Black, sans-serif" font-size="18" font-weight="900" fill="white">max</text>
+        </svg>
+      </a>
+      <nav class="nav-links">
+        <a href="#">PELÍCULAS</a>
+        <a href="#">SERIES DE TV</a>
+        <a href="#">NIÑOS Y FAMILIA</a>
+        <a href="#">MARCAS</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#" class="btn-ingresa">INGRESA</a>
+        <a href="#planes" class="btn-suscribe">SUSCRÍBETE AHORA</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO: BACKGROUND IMAGE + PROMO ===== -->
+  <section class="hero">
+    <!-- Un único fondo para el héroe -->
+
+    <!-- Dark overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Hero center content -->
+    <div class="hero-content">
+      <p class="hero-offer-label">OFERTA POR<br/><span class="hero-offer-limited">TIEMPO LIMITADO</span></p>
+      <div class="hero-pct-row">
+        <span class="hero-ahorra">AHORRA </span>
+        <span class="hero-pct">50%</span><span class="hero-ast">*</span>
+      </div>
+      <p class="hero-planes-label">SOLO EN LOS PLANES ANUALES</p>
+      <a href="#planes" class="hero-btn">SUSCRÍBETE AHORA</a>
+      <p class="hero-disclaimer">*Oferta válida hasta el 4 de mayo. Descuento válido el primer año. <a href="#">Ver términos.</a></p>
+    </div>
+  </section>
+
+  <!-- ===== PLANS ===== -->
+  <section class="plans-section" id="planes">
+    <h2 class="plans-title">ELIGE EL MEJOR PLAN PARA TI</h2>
+    <p class="plans-save">AHORRA 50%</p>
+
+    <!-- Toggle -->
+    <div class="plans-toggle">
+      <button class="toggle-btn" id="btn-mensual">MENSUAL</button>
+      <button class="toggle-btn toggle-active" id="btn-anual">ANUAL</button>
+    </div>
+
+    <!-- Annual Plans -->
+    <div class="plans-grid" id="plans-anual">
+      <div class="plan-card">
+        <div class="plan-badge">OFERTA POR TIEMPO LIMITADO</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Básico con Anuncios</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
+          </ul>
+          <div class="plan-pricing">
+            <span class="price-old">$64.490/año</span>
+            <div class="price-new"><span class="price-currency">$</span>44.290<span class="price-period">/año</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-badge">OFERTA POR TIEMPO LIMITADO</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Estándar</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
+            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>30 descargas</strong> para disfrutar offline</span></li>
+          </ul>
+          <div class="plan-pricing">
+            <span class="price-old">$80.490/año</span>
+            <div class="price-new"><span class="price-currency">$</span>57.490<span class="price-period">/año</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-badge">OFERTA POR TIEMPO LIMITADO</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Platino</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>4 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>4K Ultra HD*</strong></span></li>
+            <li><span class="feat-icon feat-icon--audio">♫</span><span>Audio <strong>Dolby Atmos*</strong></span></li>
+            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>100 descargas</strong> para disfrutar offline</span></li>
+          </ul>
+          <div class="plan-pricing">
+            <span class="price-old">$95.980/año</span>
+            <div class="price-new"><span class="price-currency">$</span>68.890<span class="price-period">/año</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Monthly Plans -->
+    <div class="plans-grid hidden" id="plans-mensual">
+      <div class="plan-card">
+        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Básico con Anuncios</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
+          </ul>
+          <div class="plan-pricing">
+            <div class="price-new"><span class="price-currency">$</span>6.490<span class="price-period">/mes</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Estándar</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
+            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>30 descargas</strong> offline</span></li>
+          </ul>
+          <div class="plan-pricing">
+            <div class="price-new"><span class="price-currency">$</span>8.490<span class="price-period">/mes</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+      <div class="plan-card">
+        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
+        <div class="plan-body">
+          <h3 class="plan-name">Platino</h3>
+          <hr class="plan-hr"/>
+          <ul class="plan-features">
+            <li><span class="feat-icon">✓</span><span><strong>4 dispositivos</strong> a la vez</span></li>
+            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>4K Ultra HD*</strong></span></li>
+            <li><span class="feat-icon feat-icon--audio">♫</span><span>Audio <strong>Dolby Atmos*</strong></span></li>
+            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>100 descargas</strong> offline</span></li>
+          </ul>
+          <div class="plan-pricing">
+            <div class="price-new"><span class="price-currency">$</span>10.490<span class="price-period">/mes</span></div>
+          </div>
+          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="plans-legal">*Full HD, 4K Ultra HD y Dolby Atmos no están disponibles en todo el contenido de cada plan. El contenido en vivo en los planes Estándar y Platino puede contener publicidad. Las descargas pueden estar limitadas de acuerdo con el tipo de contenido. Para más información, visita <a href="#">help.hbomax.com/plans</a>. Promo valida desde 2 de abril hasta el 4 de mayo solo en los planes anuales. <a href="#">Aplican términos.</a></p>
+  </section>
+
+  <!-- ===== TAGLINE + CHARACTER BANNER ===== -->
+  <section class="tagline-section">
+    <p class="tagline-text">En HBO Max tienes mucho más que ver. Si te gusta el drama, la comedia, los realities y un poco de todo, este es tu lugar.</p>
+    <div class="chars-strip">
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/family.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#c44b8a;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/reality_0.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#c0392b;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/novelas.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#2980b9;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/movies.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#1a1a2e;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/drama-1_0.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#2c3e50;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/drama.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#16a085;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/comedy.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#e67e22;"></div>
+      <div class="char-img" style="--bg:url('https://beam-images.warnermediacdn.com/2025-03/docu.jpg?host=wbd-dotcom-drupal-stg-us-east-1.s3.amazonaws.com'); background-color:#4a4a4a;"></div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ROW ===== -->
+  <section class="categories-section">
+    <div class="cats-row">
+      <div class="cat-item">
+        <div class="cat-name">NIÑOS Y FAMILIA</div>
+        <div class="cat-brand">PEPPA PIG</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">REALITY</div>
+        <div class="cat-brand">TODO EN 90 DÍAS</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">NOVELAS</div>
+        <div class="cat-subbrand">MAX ORIGINAL</div>
+        <div class="cat-brand">¿SERÁ QUE ES AMOR?</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">CINE</div>
+        <div class="cat-brand">GODZILLA VS KONG</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">DRAMA</div>
+        <div class="cat-subbrand">HBO ORIGINAL</div>
+        <div class="cat-brand">JUEGO DE TRONOS</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">ACCIÓN</div>
+        <div class="cat-subbrand">HBO ORIGINAL</div>
+        <div class="cat-brand">THE LAST OF US</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">COMEDIA</div>
+        <div class="cat-brand">THE BIG BANG THEORY</div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-name">DOCUMENTALES</div>
+        <div class="cat-brand">FAMA INFANTIL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ESTRENOS GRID ===== -->
+  <section class="estrenos-section">
+    <h2 class="estrenos-title">Estrenos de los que no pararás de hablar</h2>
+    <div class="estrenos-grid">
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-new-release-one-battle-after-another-2025-latam.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <span class="estreno-label">Del cine a HBO Max ···</span>
+          <div class="estreno-title-txt">UNA BATALLA<br/>TRAS OTRA</div>
+        </div>
+      </div>
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2026-01/hbo-max-new-release-jurassic-world-renace-2026-latam.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <span class="estreno-label">Del cine a HBO Max ···</span>
+          <div class="estreno-logo-txt">JURASSIC WORLD<br/><span>RENACE</span></div>
+        </div>
+      </div>
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2026-03/hbo-max-new-release-anaconda-2026.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <div class="estreno-cast">PAUL RUDD · JACK BLACK</div>
+          <div class="estreno-logo-txt red-txt">ANACONDA</div>
+        </div>
+      </div>
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2026-01/hbo-max-new-release-mas-que-rivales-2026-latam.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <div class="estreno-title-txt yellow-txt">MÁS QUE<br/>RIVALES</div>
+        </div>
+      </div>
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2026-01/hbo-max-new-release-the-pitt-s2-latam.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <span class="estreno-subbrand">max original</span>
+          <div class="estreno-logo-txt big-txt">THE<br/>PITT</div>
+        </div>
+      </div>
+      <div class="estreno-card" style="--bg:url('https://beam-images.warnermediacdn.com/2026-03/hbo-max-new-release-maxima-2026.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=916')">
+        <div class="estreno-overlay">
+          <span class="estreno-subbrand">max original</span>
+          <div class="estreno-logo-txt">MÁXIMA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESCUBRE LO MEJOR ===== -->
+  <section class="descubre-section">
+    <p class="descubre-label">DESCUBRE LO MEJOR EN</p>
+    <div class="descubre-genres">
+      <button class="genre-arrow">&#8249;</button>
+      <div class="genre-list" id="genre-list">
+        <span class="genre-item genre-prev">Realities</span>
+        <span class="genre-item genre-active">Acción</span>
+        <span class="genre-item genre-next">Comedia</span>
+      </div>
+      <button class="genre-arrow">&#8250;</button>
+    </div>
+    <div class="descubre-grid">
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-peacemaker-latam_2.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-superman_2.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-amor-y-muerte-latam_3.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-minecraft-latam_3.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-furiosa-latam_3.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+      <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-fairy-tail-latam_3.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
+    </div>
+    <div class="descubre-cta">
+      <a href="#planes" class="hero-btn">SUSCRÍBETE AHORA</a>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section">
+    <!-- Big HBO Max logo -->
+    <div class="faq-logo-wrap">
+      <svg viewBox="0 0 300 140" xmlns="http://www.w3.org/2000/svg" class="faq-logo-svg">
+        <text x="50%" y="65" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="white">HBO</text>
+        <text x="50%" y="128" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="white">max</text>
+      </svg>
+    </div>
+
+    <div class="faq-list" id="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>¿Cómo me registro?</span>
+          <span class="faq-chevron" id="faq-chev-0">&#8964;</span>
+        </div>
+        <div class="faq-a" id="faq-a-0">
+          <p>HBO Max está disponible en HBOMax.com y a través de los proveedores de HBO Max en la región.</p>
+          <p>Si obtienes HBO con tu paquete de TV, servicio de Internet o telefonía móvil, podrás tener acceso a HBO Max sin costo adicional. Puedes contactar a tu operador local para obtener más detalles. Para más información, visita help.max.com/plans</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>¿Dónde está disponible HBO Max?</span>
+          <span class="faq-chevron" id="faq-chev-1">&#8964;</span>
+        </div>
+        <div class="faq-a hidden" id="faq-a-1">
+          <p>HBO Max está disponible en múltiples países de Latinoamérica, incluyendo Argentina, México, Colombia, Chile y más.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>¿Cuánto cuesta HBO Max?</span>
+          <span class="faq-chevron" id="faq-chev-2">&#8964;</span>
+        </div>
+        <div class="faq-a hidden" id="faq-a-2">
+          <p>HBO Max ofrece tres planes: Básico con Anuncios, Estándar y Platino. Los precios varían según el plan y la modalidad (mensual o anual).</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>¿En qué dispositivos funciona HBO Max?</span>
+          <span class="faq-chevron" id="faq-chev-3">&#8964;</span>
+        </div>
+        <div class="faq-a hidden" id="faq-a-3">
+          <p>HBO Max funciona en Smart TVs, teléfonos y tablets Android e iOS, computadoras, Chromecast, Apple TV, consolas de videojuegos y más.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>Tengo HBO ¿Tengo acceso a HBO Max?</span>
+          <span class="faq-chevron" id="faq-chev-4">&#8964;</span>
+        </div>
+        <div class="faq-a hidden" id="faq-a-4">
+          <p>Si ya tenés HBO a través de tu proveedor de cable o internet, puede que tengas acceso a HBO Max sin costo adicional. Consultá con tu proveedor para más detalles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-nav">
+      <a href="#">AHORA EN HBO MAX</a>
+      <a href="#">PELÍCULAS</a>
+      <a href="#">SERIES DE TV</a>
+      <a href="#">VER TRÁILERS Y EXTRAS GRATIS</a>
+      <a href="#">NIÑOS Y FAMILIA</a>
+      <a href="#">AYUDA</a>
+    </div>
+    <div class="footer-legal-links">
+      <a href="#">Accesibilidad</a>
+      <a href="#">Política De Privacidad</a>
+      <a href="#">Modo Infantil</a>
+      <a href="#">Términos De Uso</a>
+      <a href="#">Administrar Cookies</a>
+      <a href="#">Comunicados De Prensa</a>
+    </div>
+    <p class="footer-copy">©2025 WarnerMedia Direct Latin America, LLC. Todos los derechos reservados. HBO Max se usa bajo licencia.</p>
+  </footer>
+
+
+</body>
+</html>
