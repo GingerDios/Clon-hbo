@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HBO Max – Mirá series, películas y más</title>
+  <title>HBO Max</title>
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- ===== STICKY BOTTOM BANNER ===== -->
+  <!-- footer -->
   <div class="sticky-banner">
     <div class="sticky-left">
       <span class="sticky-offer">OFERTA POR</span>
@@ -24,7 +24,7 @@
     <a href="#planes" class="sticky-btn">SUSCRÍBETE AHORA</a>
   </div>
 
-  <!-- ===== NAVBAR ===== -->
+  <!-- navbar -->
   <header class="navbar">
     <div class="nav-inner">
       <a href="#" class="nav-logo">
@@ -46,14 +46,12 @@
     </div>
   </header>
 
-  <!-- ===== HERO: BACKGROUND IMAGE + PROMO ===== -->
+  <!-- fondo principal-->
   <section class="hero">
-    <!-- Un único fondo para el héroe -->
 
-    <!-- Dark overlay -->
     <div class="hero-overlay"></div>
 
-    <!-- Hero center content -->
+    <!-- contenido del fondo principal -->
     <div class="hero-content">
       <p class="hero-offer-label">OFERTA POR<br/><span class="hero-offer-limited">TIEMPO LIMITADO</span></p>
       <div class="hero-pct-row">
@@ -66,18 +64,18 @@
     </div>
   </section>
 
-  <!-- ===== PLANS ===== -->
+  <!-- planes -->
   <section class="plans-section" id="planes">
     <h2 class="plans-title">ELIGE EL MEJOR PLAN PARA TI</h2>
     <p class="plans-save">AHORRA 50%</p>
 
-    <!-- Toggle -->
+    <!-- mensual/anual -->
     <div class="plans-toggle">
       <button class="toggle-btn" id="btn-mensual">MENSUAL</button>
       <button class="toggle-btn toggle-active" id="btn-anual">ANUAL</button>
     </div>
 
-    <!-- Annual Plans -->
+    <!-- anual -->
     <div class="plans-grid" id="plans-anual">
       <div class="plan-card">
         <div class="plan-badge">OFERTA POR TIEMPO LIMITADO</div>
@@ -134,62 +132,8 @@
       </div>
     </div>
 
-    <!-- Monthly Plans -->
-    <div class="plans-grid hidden" id="plans-mensual">
-      <div class="plan-card">
-        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
-        <div class="plan-body">
-          <h3 class="plan-name">Básico con Anuncios</h3>
-          <hr class="plan-hr"/>
-          <ul class="plan-features">
-            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
-            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
-          </ul>
-          <div class="plan-pricing">
-            <div class="price-new"><span class="price-currency">$</span>6.490<span class="price-period">/mes</span></div>
-          </div>
-          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
-        </div>
-      </div>
-      <div class="plan-card">
-        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
-        <div class="plan-body">
-          <h3 class="plan-name">Estándar</h3>
-          <hr class="plan-hr"/>
-          <ul class="plan-features">
-            <li><span class="feat-icon">✓</span><span><strong>2 dispositivos</strong> a la vez</span></li>
-            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>Full HD</strong></span></li>
-            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>30 descargas</strong> offline</span></li>
-          </ul>
-          <div class="plan-pricing">
-            <div class="price-new"><span class="price-currency">$</span>8.490<span class="price-period">/mes</span></div>
-          </div>
-          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
-        </div>
-      </div>
-      <div class="plan-card">
-        <div class="plan-badge plan-badge--gray">PLAN MENSUAL</div>
-        <div class="plan-body">
-          <h3 class="plan-name">Platino</h3>
-          <hr class="plan-hr"/>
-          <ul class="plan-features">
-            <li><span class="feat-icon">✓</span><span><strong>4 dispositivos</strong> a la vez</span></li>
-            <li><span class="feat-icon feat-icon--tv">⊡</span><span>Resolución <strong>4K Ultra HD*</strong></span></li>
-            <li><span class="feat-icon feat-icon--audio">♫</span><span>Audio <strong>Dolby Atmos*</strong></span></li>
-            <li><span class="feat-icon feat-icon--dl">⬇</span><span><strong>100 descargas</strong> offline</span></li>
-          </ul>
-          <div class="plan-pricing">
-            <div class="price-new"><span class="price-currency">$</span>10.490<span class="price-period">/mes</span></div>
-          </div>
-          <a href="#" class="plan-btn">ELIGE ESTE PLAN</a>
-        </div>
-      </div>
-    </div>
 
-    <p class="plans-legal">*Full HD, 4K Ultra HD y Dolby Atmos no están disponibles en todo el contenido de cada plan. El contenido en vivo en los planes Estándar y Platino puede contener publicidad. Las descargas pueden estar limitadas de acuerdo con el tipo de contenido. Para más información, visita <a href="#">help.hbomax.com/plans</a>. Promo valida desde 2 de abril hasta el 4 de mayo solo en los planes anuales. <a href="#">Aplican términos.</a></p>
-  </section>
-
-  <!-- ===== TAGLINE + CHARACTER BANNER ===== -->
+  <!-- espacio entremedio y marcos de shows -->
   <section class="tagline-section">
     <p class="tagline-text">En HBO Max tienes mucho más que ver. Si te gusta el drama, la comedia, los realities y un poco de todo, este es tu lugar.</p>
     <div class="chars-strip">
@@ -204,7 +148,7 @@
     </div>
   </section>
 
-  <!-- ===== CATEGORIES ROW ===== -->
+  <!-- categorias-->
   <section class="categories-section">
     <div class="cats-row">
       <div class="cat-item">
@@ -245,7 +189,7 @@
     </div>
   </section>
 
-  <!-- ===== ESTRENOS GRID ===== -->
+  <!-- estrenos -->
   <section class="estrenos-section">
     <h2 class="estrenos-title">Estrenos de los que no pararás de hablar</h2>
     <div class="estrenos-grid">
@@ -287,17 +231,15 @@
     </div>
   </section>
 
-  <!-- ===== DESCUBRE LO MEJOR ===== -->
+  <!-- descubre -->
   <section class="descubre-section">
     <p class="descubre-label">DESCUBRE LO MEJOR EN</p>
     <div class="descubre-genres">
-      <button class="genre-arrow">&#8249;</button>
       <div class="genre-list" id="genre-list">
         <span class="genre-item genre-prev">Realities</span>
         <span class="genre-item genre-active">Acción</span>
         <span class="genre-item genre-next">Comedia</span>
       </div>
-      <button class="genre-arrow">&#8250;</button>
     </div>
     <div class="descubre-grid">
       <div class="desc-card" style="--bg:url('https://beam-images.warnermediacdn.com/2025-12/hbo-max-best-in-peacemaker-latam_2.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com')"></div>
@@ -312,9 +254,9 @@
     </div>
   </section>
 
-  <!-- ===== FAQ ===== -->
+  <!-- faq -->
   <section class="faq-section">
-    <!-- Big HBO Max logo -->
+    <!-- logo final -->
     <div class="faq-logo-wrap">
       <svg viewBox="0 0 300 140" xmlns="http://www.w3.org/2000/svg" class="faq-logo-svg">
         <text x="50%" y="65" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="white">HBO</text>
@@ -328,51 +270,40 @@
           <span>¿Cómo me registro?</span>
           <span class="faq-chevron" id="faq-chev-0">&#8964;</span>
         </div>
-        <div class="faq-a" id="faq-a-0">
-          <p>HBO Max está disponible en HBOMax.com y a través de los proveedores de HBO Max en la región.</p>
-          <p>Si obtienes HBO con tu paquete de TV, servicio de Internet o telefonía móvil, podrás tener acceso a HBO Max sin costo adicional. Puedes contactar a tu operador local para obtener más detalles. Para más información, visita help.max.com/plans</p>
-        </div>
+        
       </div>
       <div class="faq-item">
         <div class="faq-q">
           <span>¿Dónde está disponible HBO Max?</span>
           <span class="faq-chevron" id="faq-chev-1">&#8964;</span>
         </div>
-        <div class="faq-a hidden" id="faq-a-1">
-          <p>HBO Max está disponible en múltiples países de Latinoamérica, incluyendo Argentina, México, Colombia, Chile y más.</p>
-        </div>
+      
       </div>
       <div class="faq-item">
         <div class="faq-q">
           <span>¿Cuánto cuesta HBO Max?</span>
           <span class="faq-chevron" id="faq-chev-2">&#8964;</span>
         </div>
-        <div class="faq-a hidden" id="faq-a-2">
-          <p>HBO Max ofrece tres planes: Básico con Anuncios, Estándar y Platino. Los precios varían según el plan y la modalidad (mensual o anual).</p>
-        </div>
+       
       </div>
       <div class="faq-item">
         <div class="faq-q">
           <span>¿En qué dispositivos funciona HBO Max?</span>
           <span class="faq-chevron" id="faq-chev-3">&#8964;</span>
         </div>
-        <div class="faq-a hidden" id="faq-a-3">
-          <p>HBO Max funciona en Smart TVs, teléfonos y tablets Android e iOS, computadoras, Chromecast, Apple TV, consolas de videojuegos y más.</p>
-        </div>
+        
       </div>
       <div class="faq-item">
         <div class="faq-q">
           <span>Tengo HBO ¿Tengo acceso a HBO Max?</span>
           <span class="faq-chevron" id="faq-chev-4">&#8964;</span>
         </div>
-        <div class="faq-a hidden" id="faq-a-4">
-          <p>Si ya tenés HBO a través de tu proveedor de cable o internet, puede que tengas acceso a HBO Max sin costo adicional. Consultá con tu proveedor para más detalles.</p>
-        </div>
+       
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- descripcion -->
   <footer class="footer">
     <div class="footer-nav">
       <a href="#">AHORA EN HBO MAX</a>
